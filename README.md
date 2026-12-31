@@ -1,21 +1,30 @@
-[![Mohamed Serrar’s portfolio — a screen print of Casablanca’s Atlantic waterfront](assets/casablanca.jpg)](https://portfolio-mohamed-serrar.vercel.app/)
+<p align="center">
+  <a href="https://portfolio-mohamed-serrar.vercel.app/">
+    <img src="./assets/profile-banner.png" width="100%" alt="Mohamed Serrar, Data Engineering and BI. A pixel-art workstation overlooking Casablanca at dusk.">
+  </a>
+</p>
 
-# Data engineering
+<p align="center">
+  <strong>ENSA Khouribga · Casablanca, Morocco</strong><br>
+  <a href="https://portfolio-mohamed-serrar.vercel.app/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://portfolio-mohamed-serrar.vercel.app/SERRAR_Mohamed_CV_EN.pdf">CV (PDF)</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/serrar-mohamed/">LinkedIn</a>
+</p>
 
-I’m an engineering student at **ENSA Khouribga**, based in Casablanca, Morocco. I use Python and SQL to collect live events, check their quality, and turn them into tables people can query.
-
-**[Portfolio](https://portfolio-mohamed-serrar.vercel.app/)** &nbsp;·&nbsp; [CV (PDF)](https://portfolio-mohamed-serrar.vercel.app/SERRAR_Mohamed_CV_EN.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/serrar-mohamed/)
+I'm an engineering student who builds data pipelines, warehouses, and dashboards. I use Python and SQL to collect live events, check their quality, and turn them into tables people can query.
 
 ## Selected projects
 
-### [CitiFlow Intelligence](https://github.com/SRMOHAMED01/CityBike-NYC)
+| Project | What it does |
+| :--- | :--- |
+| **[LedgerLake](https://github.com/SRMOHAMED01/LedgerLake)** | Streams simulated banking transactions through Kafka and Spark, then uses dbt to model monthly customer spending. [Read the spending model](https://github.com/SRMOHAMED01/LedgerLake/blob/main/ledgerlake/dbt_project/models/gold/customer_monthly_spending.sql). |
+| **[CitiFlow Intelligence](https://github.com/SRMOHAMED01/CityBike-NYC)** | Collects Citi Bike station reports in PostgreSQL and flags stale readings on a live Streamlit dashboard. [Explore the feed collector](https://github.com/SRMOHAMED01/CityBike-NYC/blob/main/src/speed/collector.py). |
+| **[Hospital Data Warehouse](https://github.com/SRMOHAMED01/hospital-data-warehouse)** | Loads appointment and billing records into a PostgreSQL star schema. A React dashboard shows missed appointments and monthly revenue via FastAPI. [Explore the warehouse schema](https://github.com/SRMOHAMED01/hospital-data-warehouse/blob/main/sql/schema.sql). |
+| **[RetailSync](https://github.com/SRMOHAMED01/RetailSync)** | Captures PostgreSQL changes with Debezium and Kafka, then models retail data for Power BI reporting. |
 
-Which New York City bike stations have bikes or open docks right now? CitiFlow collects Citi Bike’s station reports in PostgreSQL and flags stale readings on a live Streamlit board. [Explore the feed collector](https://github.com/SRMOHAMED01/CityBike-NYC/blob/main/src/speed/collector.py).
+## Tools I use
 
-### [LedgerLake](https://github.com/SRMOHAMED01/LedgerLake)
-
-Follow a simulated banking transaction from a Kafka stream through Spark to a dbt table that totals each customer’s monthly spending. [Read the spending model](https://github.com/SRMOHAMED01/LedgerLake/blob/main/ledgerlake/dbt_project/models/gold/customer_monthly_spending.sql).
-
-### [Hospital Data Warehouse](https://github.com/SRMOHAMED01/hospital-data-warehouse)
-
-A Python pipeline loads appointment and billing records into a PostgreSQL star schema. A React dashboard uses FastAPI to show missed appointments and monthly revenue. [Explore the warehouse schema](https://github.com/SRMOHAMED01/hospital-data-warehouse/blob/main/sql/schema.sql).
+**Pipelines** · Python, SQL, Kafka, Spark, Airflow  
+**Warehousing & BI** · PostgreSQL, Databricks, dbt, Power BI, Streamlit
