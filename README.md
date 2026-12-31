@@ -21,7 +21,7 @@ I'm an engineering student who builds data pipelines, warehouses, and dashboards
 | :--- | :--- |
 | **[LedgerLake](https://github.com/SRMOHAMED01/LedgerLake)** | Streams simulated banking transactions through Kafka and Spark, then uses dbt to model monthly customer spending. [Read the spending model](https://github.com/SRMOHAMED01/LedgerLake/blob/main/ledgerlake/dbt_project/models/gold/customer_monthly_spending.sql). |
 | **[CitiFlow Intelligence](https://github.com/SRMOHAMED01/CityBike-NYC)** | Collects Citi Bike station reports in PostgreSQL and flags stale readings on a live Streamlit dashboard. [Explore the feed collector](https://github.com/SRMOHAMED01/CityBike-NYC/blob/main/src/speed/collector.py). |
-| **[Hospital Data Warehouse](https://github.com/SRMOHAMED01/hospital-data-warehouse)** | Loads appointment and billing records into a PostgreSQL star schema. A React dashboard shows missed appointments and monthly revenue via FastAPI. [Explore the warehouse schema](https://github.com/SRMOHAMED01/hospital-data-warehouse/blob/main/sql/schema.sql). |
+| **[FraudStream](https://github.com/SRMOHAMED01/FraudStream)** | Scores simulated card payments in real time with Kafka and Apache Flink. Uses event-time account history, records the reasons behind each decision, and sends flagged payments for analyst review. [See how it works](https://github.com/SRMOHAMED01/FraudStream#readme). |
 | **[RetailSync](https://github.com/SRMOHAMED01/RetailSync)** | Captures PostgreSQL changes with Debezium and Kafka, then models retail data for Power BI reporting. |
 
 ## Tools I use
